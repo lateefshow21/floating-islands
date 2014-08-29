@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Floating Islands</title>
+  <style>
+    body { background: linear-gradient(to bottom, #87CEEB, #E0F7FA); height: 100vh; margin: 0; overflow: hidden; }
+    .island { position: absolute; background: #8BC34A; border-radius: 50%; box-shadow: 0 10px 20px rgba(0,0,0,0.2); animation: float 6s ease-in-out infinite; }
+    .island:nth-child(1) { width: 150px; height: 100px; top: 20%; left: 10%; animation-delay: 0s; }
+    .island:nth-child(2) { width: 200px; height: 130px; top: 40%; right: 15%; animation-delay: 2s; }
+    @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-30px); } }
+  </style>
+</head>
+<body>
+  <div class="island"></div>
+  <div class="island"></div>
+</body>
+</html>
